@@ -1,5 +1,5 @@
 # Akshat Garg
 
-### Under Maintenance 🚧
+## Under Maintenance 🚧
 
-A revamped portfolio launches on or before **June 7, 2026**.
+A revamped portfolio launches on or before **June 21, 2026**.
